@@ -1,0 +1,32 @@
+h1{
+  text-align: center;
+  
+}
+
+button{
+  width: 100px;
+  height: 30px;
+  margin-left: 710px;
+  background-color: rgb(53, 102, 227);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+}
+
+img{
+  position: relative;
+  top: -10px;
+  left: 100px;
+}
+
+input{
+  width: 100px;
+  height: 30px;
+  margin-left: 710px;
+  margin-top: 50px;
+
+}
+
+h3{
+  margin-left: 660px;
+}
